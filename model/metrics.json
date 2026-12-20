@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.8747,
+  "precision": 0.8814,
+  "recall": 0.7852,
+  "f1": 0.8305,
+  "roc_auc": 0.9267,
+  "threshold": 0.46,
+  "model": "Random Forest + PCA (47 komponen)"
+}
