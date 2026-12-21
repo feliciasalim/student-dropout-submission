@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-import joblib
+import pickle
 import pandas as pd
 import streamlit as st
 
